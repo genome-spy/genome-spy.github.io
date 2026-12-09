@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://genomespy.app/docs/grammar/legend/">
       
       
+      
+      
         <link rel="prev" href="../title/">
       
       
@@ -21,23 +25,24 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="zensical-0.0.51">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
-        <title>Legend - GenomeSpy Docs</title>
+        <title>Legends - GenomeSpy Docs</title>
       
     
     
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.62c9b9cc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.66234c7e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -60,7 +65,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/api-reference.css">
     
-    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -73,7 +78,7 @@
   
 
 
-<meta property="og:title" content="Legend" />
+<meta property="og:title" content="Legends" />
 <meta property="og:type" content="article" />
 
 <meta property="og:url" content="https:&#x2f;&#x2f;genomespy.app&#x2f;docs&#x2f;grammar&#x2f;legend&#x2f;" />
@@ -108,14 +113,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#legend" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -133,9 +135,10 @@
   <img src="../../img/bowtie.svg" alt="GenomeSpy Docs">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -147,7 +150,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Legend
+              Legends
             
           </span>
         </div>
@@ -160,7 +163,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
     
   
 </form>
@@ -173,9 +176,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -189,7 +193,7 @@
         <a href="https://github.com/genome-spy/genome-spy" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -234,7 +238,7 @@
       <a href="https://github.com/genome-spy/genome-spy" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -341,6 +345,8 @@
       
         
       
+        
+      
     
     
     
@@ -376,20 +382,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Grammar
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -442,20 +449,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Data Input
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -479,10 +487,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -506,10 +514,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -533,18 +541,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -554,6 +563,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -653,20 +668,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Transform
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -690,10 +706,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -717,10 +733,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -744,10 +760,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transform/categorical-coverage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Categorical coverage
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -771,10 +814,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -798,10 +841,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -825,10 +868,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -852,10 +895,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -879,10 +922,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -906,10 +949,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -933,10 +976,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -960,10 +1003,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -987,10 +1030,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1014,10 +1057,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1041,10 +1084,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1068,10 +1111,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1095,10 +1138,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1122,10 +1165,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1149,10 +1192,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transform/joinaggregate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Join Aggregate
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1176,10 +1246,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1203,10 +1273,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1230,10 +1300,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1257,10 +1327,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1284,10 +1354,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1311,10 +1381,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transform/publish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Publish
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1338,10 +1435,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1365,10 +1462,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1392,10 +1489,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1419,10 +1516,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1446,10 +1543,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1473,10 +1570,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1500,18 +1597,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1521,6 +1619,8 @@
       
         
           
+        
+      
         
       
         
@@ -1572,20 +1672,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Graphical Marks
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1609,10 +1710,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1636,10 +1737,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1663,10 +1764,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark/raster/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Raster
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1690,10 +1818,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1717,10 +1845,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1744,10 +1872,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1771,18 +1899,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1806,10 +1935,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1866,20 +1995,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   View Composition
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1903,10 +2033,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1930,10 +2060,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1957,10 +2087,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1984,10 +2114,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2011,18 +2141,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2046,10 +2177,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Projection
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -2073,10 +2231,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2100,10 +2258,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2127,10 +2285,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -2418,10 +2576,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2445,10 +2603,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2472,10 +2630,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2499,10 +2657,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2526,10 +2684,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2553,10 +2711,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2624,20 +2783,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Working with Sample Collections
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2661,10 +2821,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2688,10 +2848,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2715,10 +2875,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2742,10 +2902,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2769,10 +2929,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2796,10 +2956,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2823,10 +2983,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2900,20 +3061,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   JavaScript API
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2937,10 +3099,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2964,10 +3126,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2991,10 +3153,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3018,10 +3180,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3045,10 +3207,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3072,10 +3234,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3099,10 +3261,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3126,10 +3288,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3153,10 +3315,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3180,10 +3342,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3200,6 +3363,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -3277,20 +3446,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Examples
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3314,10 +3484,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3341,10 +3511,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3368,10 +3538,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3395,10 +3565,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3422,10 +3592,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3449,10 +3619,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3476,10 +3646,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3503,10 +3673,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3530,10 +3700,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3557,10 +3727,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../examples/genomic-data/sell-promoter-enhancer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SELL Promoter–Enhancer Contact
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -3584,10 +3781,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3611,10 +3808,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3638,10 +3835,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3665,10 +3862,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3692,10 +3889,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3719,10 +3916,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3746,10 +3943,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../examples/genomic-data/chromhmm-epilogos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  ChromHMM and Epilogos at Gata4
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -3773,10 +3997,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3800,10 +4024,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3827,10 +4051,38 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../examples/generic/mouse-brain-cell-atlas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mouse Brain Cell Atlas with MERFISH
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -4131,12 +4383,17 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
     <a href="https://github.com/genome-spy/genome-spy/edit/master/docs/grammar/legend.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+      <span aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+      </span>
+      <span class="md-visually-hidden">Edit this page</span>
     </a>
   
   
@@ -4384,16 +4641,17 @@ scale:</p>
 <span class="w">  </span><span class="nt">&quot;bind&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;legend&quot;</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>Drag the ramp to create a range, drag the brush to move it, and use the wheel to
-resize. Double-click to clear; clicking outside the brush without dragging also
-clears it. <code>select.on</code>, <code>select.clear</code>, and <code>select.zoom</code> customize these events
-without enabling a plot brush for the color component.</p>
-<p>Ranges include the lower endpoint and exclude the upper endpoint. Brushing to
-the numeric maximum removes the upper limit: <code>&gt;= 5000</code> includes penguins weighing
-5000 g or more, including values above the displayed maximum. Moving or resizing
-inward restores a finite upper bound.
-Brushing preserves the color domain; domain changes preserve stored bounds and
-clip only the visible brush. Explicit dataflow filtering can still affect domains.</p>
+<p>Drag the ramp to create a range or drag inside the brush to move it. Drag a
+visible edge to adjust one endpoint, or use the wheel to resize around the
+pointer. Double-click to clear the brush, or click outside it without dragging.
+<code>select.on</code>, <code>select.clear</code>, and <code>select.zoom</code> customize brushing events.</p>
+<p>Ranges include the lower endpoint and exclude the upper endpoint. Dragging the
+upper edge to the numeric maximum removes the upper limit. For example,
+<code>&gt;= 5000</code> includes penguins weighing 5000 g or more, including values above the
+displayed maximum. Moving the upper edge inward restores a finite upper bound.
+Brushing preserves the color domain. Domain changes preserve stored bounds and
+clip only the visible brush. Explicit dataflow filtering can still affect
+domains.</p>
 <p>Predicates test raw numeric values from the consuming view's same channel.
 Use <code>project: {color: "fill"}</code> to target another quantitative color input.
 An initial range uses <code>value: {color: [3500, 5000]}</code>; an upper endpoint of
@@ -4408,11 +4666,13 @@ for transparent backgrounds. Set shared defaults with
 its space to keep layout stable.
 Set <code>legend.selectionLabel: false</code> to hide it and reclaim the space, or use
 <code>config.legend.selectionLabel: false</code> globally. Ticks and brushing remain available.</p>
-<p>Bindings require an unconditional quantitative field and a monotonic, invertible
-continuous scale, such as linear or logarithmic. Discrete color buckets are
-unsupported. Each shared or collected legend binds one selection with compatible
-event and brush settings. Compatible <code>push: "outer"</code> declarations can share bounds
-across independent scales and differently oriented ramps.</p>
+<p>Bindings require a quantitative field and a monotonic, invertible continuous
+scale, such as linear or logarithmic. Raster legends brush the raw field even
+when color has value overrides. Other marks require an unconditional field.
+Discrete color buckets are unsupported. Each shared or collected legend binds
+one selection with compatible event and brush settings. Compatible
+<code>push: "outer"</code> declarations can share bounds across independent scales and
+differently oriented ramps.</p>
 <div class="admonition note">
 <p class="admonition-title">Vega-Lite compatibility</p>
 <p>Gradient interval legend binding is a GenomeSpy extension to Vega-Lite's
@@ -4675,8 +4935,8 @@ with <code>titleOrient</code>.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;legend&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;title&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Sample group&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;titleOrient&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;left&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;titlePadding&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">    </span><span class="nt">&quot;titleOrient&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;bottom&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;titleAnchor&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;middle&quot;</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -4799,415 +5059,273 @@ or a channel-level <code>legend</code> object to override a single legend. The o
 <h2 id="properties">Properties<a class="headerlink" href="#properties" title="Permanent link">&para;</a></h2>
 <dl>
 <dt><code>backgroundFill</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Fill color of the legend background.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Fill color of the legend background.</p>
 </dd>
 <dt><code>backgroundFillOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the legend background fill.</p>
+<dd>Type: number<p>Opacity of the legend background fill.</p>
 </dd>
 <dt><code>backgroundStroke</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Stroke color of the legend background.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Stroke color of the legend background.</p>
 </dd>
 <dt><code>backgroundStrokeOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the legend background stroke.</p>
+<dd>Type: number<p>Opacity of the legend background stroke.</p>
 </dd>
 <dt><code>backgroundStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Stroke width of the legend background border.</p>
+<dd>Type: number<p>Stroke width of the legend background border.</p>
 </dd>
 <dt><code>columns</code></dt>
-<dd>
-<p>Type: number</p>
-<p>The number of columns in which to arrange symbol legend entries.</p>
+<dd>Type: number<p>The number of columns in which to arrange symbol legend entries.</p>
 </dd>
 <dt><code>direction</code></dt>
-<dd>
-<p>Type: <code>"vertical"</code> | <code>"horizontal"</code></p>
-<p>The direction in which legend entries are laid out. This is independent of <code>orient</code>, which selects the legend region.</p>
+<dd>Type: <code>"vertical"</code> | <code>"horizontal"</code><p>The direction in which legend entries are laid out. This is independent of <code>orient</code>, which selects the legend region.</p>
 <p><strong>Default value:</strong> <code>"vertical"</code></p>
 </dd>
 <dt><code>gradientLength</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Fixed length of the gradient ramp in pixels. This is the width of a horizontal ramp and the height of a vertical ramp. When omitted, the ramp fills available space when its direction is parallel to its legend region. Otherwise its natural length is 200 pixels.</p>
+<dd>Type: number<p>Fixed length of the gradient ramp in pixels. This is the width of a horizontal ramp and the height of a vertical ramp. When omitted, the ramp fills available space when its direction is parallel to its legend region. Otherwise its natural length is 200 pixels.</p>
 </dd>
 <dt><code>gradientOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the gradient ramp.</p>
+<dd>Type: number<p>Opacity of the gradient ramp.</p>
 <p><strong>Default value:</strong> <code>1</code></p>
 </dd>
 <dt><code>gradientStrokeColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Stroke color of the gradient ramp border.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Stroke color of the gradient ramp border.</p>
 </dd>
 <dt><code>gradientStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Stroke width of the gradient ramp border in pixels.</p>
+<dd>Type: number<p>Stroke width of the gradient ramp border in pixels.</p>
 <p><strong>Default value:</strong> <code>0</code></p>
 </dd>
 <dt><code>gradientThickness</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Thickness of the gradient ramp in pixels.</p>
+<dd>Type: number<p>Thickness of the gradient ramp in pixels.</p>
 <p><strong>Default value:</strong> <code>12</code></p>
 </dd>
 <dt><code>labelLimit</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Maximum label text width in pixels.</p>
+<dd>Type: number<p>Maximum label text width in pixels.</p>
 </dd>
 <dt><code>offset</code></dt>
-<dd>
-<p>Type: number</p>
-<p>External gap in pixels between the legend and the plot edge.</p>
+<dd>Type: number<p>External gap in pixels between the legend and the plot edge.</p>
 </dd>
 <dt><code>orient</code></dt>
-<dd>
-<p>Type: <code>"left"</code> | <code>"right"</code> | <code>"top"</code> | <code>"bottom"</code> | <code>"top-left"</code> | <code>"top-right"</code> | <code>"bottom-left"</code> | <code>"bottom-right"</code> | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>The plot side or inside corner where the legend is placed. Side legends are placed outside the plot area. Corner legends are placed inside the plot area.</p>
+<dd>Type: <code>"left"</code> | <code>"right"</code> | <code>"top"</code> | <code>"bottom"</code> | <code>"top-left"</code> | <code>"top-right"</code> | <code>"bottom-left"</code> | <code>"bottom-right"</code> | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>The plot side or inside corner where the legend is placed. Side legends are placed outside the plot area. Corner legends are placed inside the plot area.</p>
 </dd>
 <dt><code>padding</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Internal padding in pixels around the legend content and background.</p>
+<dd>Type: number<p>Internal padding in pixels around the legend content and background.</p>
 </dd>
 <dt><code>selectionLabel</code></dt>
-<dd>
-<p>Type: boolean</p>
-<p>Show the selected numeric range below a bound gradient legend. Set to <code>false</code> to hide the readout and remove its reserved space. Does not affect gradient ticks or the brush.</p>
+<dd>Type: boolean<p>Show the selected numeric range below a bound gradient legend. Set to <code>false</code> to hide the readout and remove its reserved space. Does not affect gradient ticks or the brush.</p>
 <p><strong>Default value:</strong> <code>true</code></p>
 </dd>
 <dt><code>style</code></dt>
-<dd>
-<p>Type: string | string[] | null</p>
-<p>Named style reference or references resolved from <code>config.style</code>. If an array is provided, later styles override earlier ones. Set to <code>null</code> to reset inherited legend styles.</p>
+<dd>Type: string | string[] | null<p>Named style reference or references resolved from <code>config.style</code>. If an array is provided, later styles override earlier ones. Set to <code>null</code> to reset inherited legend styles.</p>
 </dd>
 <dt><code>symbolFillColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol fill color. Overrides inherited fill styling, except when the legend encodes fill or uses fill to encode color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol fill color. Overrides inherited fill styling, except when the legend encodes fill or uses fill to encode color.</p>
 </dd>
 <dt><code>symbolOpacity</code></dt>
-<dd>
-<p>Type: number | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol opacity. Overrides inherited mark and encoding opacity, except when the legend encodes opacity. Set to 1 to keep a category key opaque while selections dim the data marks.</p>
+<dd>Type: number | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol opacity. Overrides inherited mark and encoding opacity, except when the legend encodes opacity. Set to 1 to keep a category key opaque while selections dim the data marks.</p>
 </dd>
 <dt><code>symbolSize</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Symbol size in pixels squared. Overrides inherited styling, except when the legend encodes size.</p>
+<dd>Type: number<p>Symbol size in pixels squared. Overrides inherited styling, except when the legend encodes size.</p>
 </dd>
 <dt><code>symbolStrokeColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol stroke color. Overrides inherited stroke styling, except when the legend encodes stroke or uses stroke to encode color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol stroke color. Overrides inherited stroke styling, except when the legend encodes stroke or uses stroke to encode color.</p>
 </dd>
 <dt><code>symbolStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Symbol stroke width in pixels. Overrides inherited styling, except when the legend encodes stroke width.</p>
+<dd>Type: number<p>Symbol stroke width in pixels. Overrides inherited styling, except when the legend encodes stroke width.</p>
 </dd>
 <dt><code>symbolType</code></dt>
-<dd>
-<p>Type: string</p>
-<p>Symbol shape. Overrides inherited styling, except when the legend encodes shape.</p>
+<dd>Type: string<p>Symbol shape. Overrides inherited styling, except when the legend encodes shape.</p>
 </dd>
 <dt><code>tickCount</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Desired number of ticks for a quantitative gradient legend. Explicit <code>values</code> take precedence over this property.</p>
-<p><strong>Default value:</strong> <code>5</code></p>
+<dd>Type: number<p>Desired number of ticks for a quantitative gradient legend. Explicit <code>values</code> take precedence over this property.</p>
+<p><strong>Default value:</strong> Based on ramp length for logarithmic scales, <code>5</code> otherwise.</p>
 </dd>
 <dt><code>title</code></dt>
-<dd>
-<p>Type: string | null</p>
-<p>Title text for the legend. If <code>null</code>, the title is removed.</p>
+<dd>Type: string | null<p>Title text for the legend. If <code>null</code>, the title is removed.</p>
+</dd>
+<dt><code>titleAlign</code></dt>
+<dd>Type: <code>"left"</code> | <code>"center"</code> | <code>"right"</code><p>Horizontal alignment of the title text around its anchor. This overrides the automatic alignment without moving the anchor.</p>
+<p><strong>Default value:</strong> Follows <code>titleAnchor</code> for top/bottom titles; <code>"left"</code> for side titles.</p>
+</dd>
+<dt><code>titleAnchor</code></dt>
+<dd>Type: <code>None</code> | <code>start</code> | <code>middle</code> | <code>end</code><p>Position of the title along the legend body. For top and bottom titles, <code>"start"</code>, <code>"middle"</code>, and <code>"end"</code> place it at the left, center, and right. For left and right titles, they place it at the top, middle, and bottom. <code>null</code> uses the automatic anchor.</p>
+<p><strong>Default value:</strong> <code>"start"</code> for top/bottom titles, <code>"middle"</code> for side titles.</p>
 </dd>
 <dt><code>titleOrient</code></dt>
-<dd>
-<p>Type: <code>"top"</code> | <code>"bottom"</code> | <code>"left"</code> | <code>"right"</code></p>
-<p>The side of the legend on which to place the title.</p>
+<dd>Type: <code>"top"</code> | <code>"bottom"</code> | <code>"left"</code> | <code>"right"</code><p>The side of the legend on which to place the title.</p>
 </dd>
 <dt><code>values</code></dt>
-<dd>
-<p>Type: array</p>
-<p>Explicit values to show in the legend. For discrete symbol legends, the values define an ordered subset of entries. For quantitative symbol and gradient legends, the values define the shown representative values or ticks.</p>
+<dd>Type: array<p>Explicit values to show in the legend. For discrete symbol legends, the values define an ordered subset of entries. For quantitative symbol and gradient legends, the values define the shown representative values or ticks.</p>
 </dd>
 </dl>
 <h3 id="config-properties">Config Properties<a class="headerlink" href="#config-properties" title="Permanent link">&para;</a></h3>
 <dl>
 <dt><code>backgroundFill</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Fill color of the legend background.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Fill color of the legend background.</p>
 </dd>
 <dt><code>backgroundFillOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the legend background fill.</p>
+<dd>Type: number<p>Opacity of the legend background fill.</p>
 </dd>
 <dt><code>backgroundStroke</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Stroke color of the legend background.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Stroke color of the legend background.</p>
 </dd>
 <dt><code>backgroundStrokeOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the legend background stroke.</p>
+<dd>Type: number<p>Opacity of the legend background stroke.</p>
 </dd>
 <dt><code>backgroundStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Stroke width of the legend background border.</p>
+<dd>Type: number<p>Stroke width of the legend background border.</p>
 </dd>
 <dt><code>columnPadding</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Padding between legend columns in pixels.</p>
+<dd>Type: number<p>Padding between legend columns in pixels.</p>
 </dd>
 <dt><code>columns</code></dt>
-<dd>
-<p>Type: number</p>
-<p>The number of columns in which to arrange symbol legend entries.</p>
+<dd>Type: number<p>The number of columns in which to arrange symbol legend entries.</p>
 </dd>
 <dt><code>direction</code></dt>
-<dd>
-<p>Type: <code>"vertical"</code> | <code>"horizontal"</code></p>
-<p>The direction in which legend entries are laid out. This is independent of <code>orient</code>, which selects the legend region.</p>
+<dd>Type: <code>"vertical"</code> | <code>"horizontal"</code><p>The direction in which legend entries are laid out. This is independent of <code>orient</code>, which selects the legend region.</p>
 <p><strong>Default value:</strong> <code>"vertical"</code></p>
 </dd>
 <dt><code>disable</code></dt>
-<dd>
-<p>Type: boolean | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Disable automatic legend creation. Use <code>legend: null</code> on an encoding channel to remove that channel's legend.</p>
+<dd>Type: boolean | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Disable automatic legend creation. Use <code>legend: null</code> on an encoding channel to remove that channel's legend.</p>
 <p><strong>Default value:</strong> <code>false</code></p>
 </dd>
 <dt><code>gradientLength</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Fixed length of the gradient ramp in pixels. This is the width of a horizontal ramp and the height of a vertical ramp. When omitted, the ramp fills available space when its direction is parallel to its legend region. Otherwise its natural length is 200 pixels.</p>
+<dd>Type: number<p>Fixed length of the gradient ramp in pixels. This is the width of a horizontal ramp and the height of a vertical ramp. When omitted, the ramp fills available space when its direction is parallel to its legend region. Otherwise its natural length is 200 pixels.</p>
 </dd>
 <dt><code>gradientOpacity</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Opacity of the gradient ramp.</p>
+<dd>Type: number<p>Opacity of the gradient ramp.</p>
 <p><strong>Default value:</strong> <code>1</code></p>
 </dd>
 <dt><code>gradientStrokeColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Stroke color of the gradient ramp border.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Stroke color of the gradient ramp border.</p>
 </dd>
 <dt><code>gradientStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Stroke width of the gradient ramp border in pixels.</p>
+<dd>Type: number<p>Stroke width of the gradient ramp border in pixels.</p>
 <p><strong>Default value:</strong> <code>0</code></p>
 </dd>
 <dt><code>gradientThickness</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Thickness of the gradient ramp in pixels.</p>
+<dd>Type: number<p>Thickness of the gradient ramp in pixels.</p>
 <p><strong>Default value:</strong> <code>12</code></p>
 </dd>
 <dt><code>labelAlign</code></dt>
-<dd>
-<p>Type: <code>"left"</code> | <code>"center"</code> | <code>"right"</code></p>
-<p>Horizontal alignment of legend labels.</p>
+<dd>Type: <code>"left"</code> | <code>"center"</code> | <code>"right"</code><p>Horizontal alignment of legend labels.</p>
 </dd>
 <dt><code>labelBaseline</code></dt>
-<dd>
-<p>Type: <code>"top"</code> | <code>"middle"</code> | <code>"bottom"</code> | <code>"alphabetic"</code> | <code>"baseline"</code></p>
-<p>Baseline alignment of legend labels.</p>
+<dd>Type: <code>"top"</code> | <code>"middle"</code> | <code>"bottom"</code> | <code>"alphabetic"</code> | <code>"baseline"</code><p>Baseline alignment of legend labels.</p>
 </dd>
 <dt><code>labelColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Legend label color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Legend label color.</p>
 </dd>
 <dt><code>labelFont</code></dt>
-<dd>
-<p>Type: string</p>
-<p>Legend label font.</p>
+<dd>Type: string<p>Legend label font.</p>
 </dd>
 <dt><code>labelFontSize</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Legend label font size in pixels.</p>
+<dd>Type: number<p>Legend label font size in pixels.</p>
 </dd>
 <dt><code>labelFontStyle</code></dt>
-<dd>
-<p>Type: <code>"normal"</code> | <code>"italic"</code></p>
-<p>Legend label font style.</p>
+<dd>Type: <code>"normal"</code> | <code>"italic"</code><p>Legend label font style.</p>
 </dd>
 <dt><code>labelFontWeight</code></dt>
-<dd>
-<p>Type: number | <code>"thin"</code> | <code>"light"</code> | <code>"regular"</code> | <code>"normal"</code> | <code>"medium"</code> | <code>"bold"</code> | <code>"black"</code></p>
-<p>Legend label font weight.</p>
+<dd>Type: number | <code>"thin"</code> | <code>"light"</code> | <code>"regular"</code> | <code>"normal"</code> | <code>"medium"</code> | <code>"bold"</code> | <code>"black"</code><p>Legend label font weight.</p>
 </dd>
 <dt><code>labelLimit</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Maximum label text width in pixels.</p>
+<dd>Type: number<p>Maximum label text width in pixels.</p>
 </dd>
 <dt><code>labelOffset</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Offset between legend symbols and labels in pixels.</p>
+<dd>Type: number<p>Offset between legend symbols and labels in pixels.</p>
 </dd>
 <dt><code>layout</code></dt>
-<dd>
-<p>Type: <a href="https://genomespy.app/docs/grammar/types/#legendlayout">LegendLayout</a></p>
-<p>Layout of complete legends within each orientation region. A general direction or anchor applies to every region unless the orientation has its own override.</p>
+<dd>Type: <a href="https://genomespy.app/docs/grammar/types/#legendlayout">LegendLayout</a><p>Layout of complete legends within each orientation region. A general direction or anchor applies to every region unless the orientation has its own override.</p>
 </dd>
 <dt><code>offset</code></dt>
-<dd>
-<p>Type: number</p>
-<p>External gap in pixels between the legend and the plot edge.</p>
+<dd>Type: number<p>External gap in pixels between the legend and the plot edge.</p>
 </dd>
 <dt><code>orient</code></dt>
-<dd>
-<p>Type: <code>"left"</code> | <code>"right"</code> | <code>"top"</code> | <code>"bottom"</code> | <code>"top-left"</code> | <code>"top-right"</code> | <code>"bottom-left"</code> | <code>"bottom-right"</code> | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>The plot side or inside corner where the legend is placed. Side legends are placed outside the plot area. Corner legends are placed inside the plot area.</p>
+<dd>Type: <code>"left"</code> | <code>"right"</code> | <code>"top"</code> | <code>"bottom"</code> | <code>"top-left"</code> | <code>"top-right"</code> | <code>"bottom-left"</code> | <code>"bottom-right"</code> | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>The plot side or inside corner where the legend is placed. Side legends are placed outside the plot area. Corner legends are placed inside the plot area.</p>
 </dd>
 <dt><code>padding</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Internal padding in pixels around the legend content and background.</p>
+<dd>Type: number<p>Internal padding in pixels around the legend content and background.</p>
 </dd>
 <dt><code>rowPadding</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Padding between legend rows in pixels.</p>
+<dd>Type: number<p>Padding between legend rows in pixels.</p>
 </dd>
 <dt><code>selectionLabel</code></dt>
-<dd>
-<p>Type: boolean</p>
-<p>Show the selected numeric range below a bound gradient legend. Set to <code>false</code> to hide the readout and remove its reserved space. Does not affect gradient ticks or the brush.</p>
+<dd>Type: boolean<p>Show the selected numeric range below a bound gradient legend. Set to <code>false</code> to hide the readout and remove its reserved space. Does not affect gradient ticks or the brush.</p>
 <p><strong>Default value:</strong> <code>true</code></p>
 </dd>
 <dt><code>spacing</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Spacing in pixels between legends collected into the same legend region.</p>
+<dd>Type: number<p>Spacing in pixels between legends collected into the same legend region.</p>
 </dd>
 <dt><code>style</code></dt>
-<dd>
-<p>Type: string | string[] | null</p>
-<p>Named style reference or references resolved from <code>config.style</code>. If an array is provided, later styles override earlier ones. Set to <code>null</code> to reset inherited legend styles.</p>
+<dd>Type: string | string[] | null<p>Named style reference or references resolved from <code>config.style</code>. If an array is provided, later styles override earlier ones. Set to <code>null</code> to reset inherited legend styles.</p>
 </dd>
 <dt><code>symbolBaseFillColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Base fill color for legend symbols when the legend does not encode fill.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Base fill color for legend symbols when the legend does not encode fill.</p>
 </dd>
 <dt><code>symbolBaseStrokeColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Base stroke color for legend symbols when the legend does not encode stroke.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Base stroke color for legend symbols when the legend does not encode stroke.</p>
 </dd>
 <dt><code>symbolFillColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol fill color. Overrides inherited fill styling, except when the legend encodes fill or uses fill to encode color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol fill color. Overrides inherited fill styling, except when the legend encodes fill or uses fill to encode color.</p>
 </dd>
 <dt><code>symbolOffset</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Offset applied to legend symbols in pixels.</p>
+<dd>Type: number<p>Offset applied to legend symbols in pixels.</p>
 </dd>
 <dt><code>symbolOpacity</code></dt>
-<dd>
-<p>Type: number | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol opacity. Overrides inherited mark and encoding opacity, except when the legend encodes opacity. Set to 1 to keep a category key opaque while selections dim the data marks.</p>
+<dd>Type: number | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol opacity. Overrides inherited mark and encoding opacity, except when the legend encodes opacity. Set to 1 to keep a category key opaque while selections dim the data marks.</p>
 </dd>
 <dt><code>symbolSize</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Symbol size in pixels squared. Overrides inherited styling, except when the legend encodes size.</p>
+<dd>Type: number<p>Symbol size in pixels squared. Overrides inherited styling, except when the legend encodes size.</p>
 </dd>
 <dt><code>symbolStrokeColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Symbol stroke color. Overrides inherited stroke styling, except when the legend encodes stroke or uses stroke to encode color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Symbol stroke color. Overrides inherited stroke styling, except when the legend encodes stroke or uses stroke to encode color.</p>
 </dd>
 <dt><code>symbolStrokeWidth</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Symbol stroke width in pixels. Overrides inherited styling, except when the legend encodes stroke width.</p>
+<dd>Type: number<p>Symbol stroke width in pixels. Overrides inherited styling, except when the legend encodes stroke width.</p>
 </dd>
 <dt><code>symbolType</code></dt>
-<dd>
-<p>Type: string</p>
-<p>Symbol shape. Overrides inherited styling, except when the legend encodes shape.</p>
+<dd>Type: string<p>Symbol shape. Overrides inherited styling, except when the legend encodes shape.</p>
 </dd>
 <dt><code>tickCount</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Desired number of ticks for a quantitative gradient legend. Explicit <code>values</code> take precedence over this property.</p>
-<p><strong>Default value:</strong> <code>5</code></p>
+<dd>Type: number<p>Desired number of ticks for a quantitative gradient legend. Explicit <code>values</code> take precedence over this property.</p>
+<p><strong>Default value:</strong> Based on ramp length for logarithmic scales, <code>5</code> otherwise.</p>
 </dd>
 <dt><code>title</code></dt>
-<dd>
-<p>Type: string | null</p>
-<p>Title text for the legend. If <code>null</code>, the title is removed.</p>
+<dd>Type: string | null<p>Title text for the legend. If <code>null</code>, the title is removed.</p>
+</dd>
+<dt><code>titleAlign</code></dt>
+<dd>Type: <code>"left"</code> | <code>"center"</code> | <code>"right"</code><p>Horizontal alignment of the title text around its anchor. This overrides the automatic alignment without moving the anchor.</p>
+<p><strong>Default value:</strong> Follows <code>titleAnchor</code> for top/bottom titles; <code>"left"</code> for side titles.</p>
+</dd>
+<dt><code>titleAnchor</code></dt>
+<dd>Type: <code>None</code> | <code>start</code> | <code>middle</code> | <code>end</code><p>Position of the title along the legend body. For top and bottom titles, <code>"start"</code>, <code>"middle"</code>, and <code>"end"</code> place it at the left, center, and right. For left and right titles, they place it at the top, middle, and bottom. <code>null</code> uses the automatic anchor.</p>
+<p><strong>Default value:</strong> <code>"start"</code> for top/bottom titles, <code>"middle"</code> for side titles.</p>
 </dd>
 <dt><code>titleColor</code></dt>
-<dd>
-<p>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a></p>
-<p>Legend title color.</p>
+<dd>Type: string | <a href="https://genomespy.app/docs/grammar/expressions/">ExprRef</a><p>Legend title color.</p>
 </dd>
 <dt><code>titleFont</code></dt>
-<dd>
-<p>Type: string</p>
-<p>Legend title font.</p>
+<dd>Type: string<p>Legend title font.</p>
 </dd>
 <dt><code>titleFontSize</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Legend title font size in pixels.</p>
+<dd>Type: number<p>Legend title font size in pixels.</p>
 </dd>
 <dt><code>titleFontStyle</code></dt>
-<dd>
-<p>Type: <code>"normal"</code> | <code>"italic"</code></p>
-<p>Legend title font style.</p>
+<dd>Type: <code>"normal"</code> | <code>"italic"</code><p>Legend title font style.</p>
 </dd>
 <dt><code>titleFontWeight</code></dt>
-<dd>
-<p>Type: number | <code>"thin"</code> | <code>"light"</code> | <code>"regular"</code> | <code>"normal"</code> | <code>"medium"</code> | <code>"bold"</code> | <code>"black"</code></p>
-<p>Legend title font weight.</p>
+<dd>Type: number | <code>"thin"</code> | <code>"light"</code> | <code>"regular"</code> | <code>"normal"</code> | <code>"medium"</code> | <code>"bold"</code> | <code>"black"</code><p>Legend title font weight.</p>
 </dd>
 <dt><code>titleLimit</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Maximum title text width in pixels.</p>
+<dd>Type: number<p>Maximum title text width in pixels.</p>
 </dd>
 <dt><code>titleOrient</code></dt>
-<dd>
-<p>Type: <code>"top"</code> | <code>"bottom"</code> | <code>"left"</code> | <code>"right"</code></p>
-<p>The side of the legend on which to place the title.</p>
+<dd>Type: <code>"top"</code> | <code>"bottom"</code> | <code>"left"</code> | <code>"right"</code><p>The side of the legend on which to place the title.</p>
 </dd>
 <dt><code>titlePadding</code></dt>
-<dd>
-<p>Type: number</p>
-<p>Padding in pixels between the legend title and the legend body.</p>
+<dd>Type: number<p>Padding in pixels between the legend title and the legend body.</p>
 </dd>
 <dt><code>values</code></dt>
-<dd>
-<p>Type: array</p>
-<p>Explicit values to show in the legend. For discrete symbol legends, the values define an ordered subset of entries. For quantitative symbol and gradient legends, the values define the shown representative values or ticks.</p>
+<dd>Type: array<p>Explicit values to show in the legend. For discrete symbol legends, the values define an ordered subset of entries. For quantitative symbol and gradient legends, the values define the shown representative values or ticks.</p>
 </dd>
 </dl>
 
@@ -5256,7 +5374,7 @@ or a channel-level <code>legend</code> object to override a single legend. The o
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -5264,10 +5382,15 @@ or a channel-level <code>legend</code> object to override a single legend. The o
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.indexes","content.action.edit"],"search":"../../assets/javascripts/workers/search.b6b7e04f.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.indexes","content.action.edit"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7f30b55.min.js"></script>
+      <script src="../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
         <script src="../../app/index.js" type="module"></script>
       

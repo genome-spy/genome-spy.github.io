@@ -56,7 +56,6 @@
         "max": 1.2,
         "step": 0.05,
         "name": "LogR decompaction (gamma)",
-        "debounce": 100,
         "description": "Controls LogR decompaction in the ASCAT copy-number equations."
       }
     },
@@ -227,8 +226,14 @@
                 "expr": "datum.chr !== 'X'"
               },
               {
+                "type": "formula",
+                "expr": "pow(2, datum.logRMean / gamma)",
+                "as": "copyNumberRatio",
+                "description": "Convert LogR to a copy-number ratio once per segment before combining it with the candidate grid."
+              },
+              {
                 "type": "project",
-                "fields": ["logRMean", "bafMean", "nProbes"]
+                "fields": ["copyNumberRatio", "bafMean", "nProbes"]
               },
               {
                 "type": "formula",
@@ -241,31 +246,19 @@
         },
         {
           "type": "formula",
-          "expr": "(datum.rhoCandidate - 1 + pow(2, datum.logRMean / gamma) * datum.bafMean * (2 * (1 - datum.rhoCandidate) + datum.rhoCandidate * datum.psiCandidate)) / datum.rhoCandidate",
+          "expr": "(datum.rhoCandidate - 1 + datum.copyNumberRatio * datum.bafMean * (2 * (1 - datum.rhoCandidate) + datum.rhoCandidate * datum.psiCandidate)) / datum.rhoCandidate",
           "as": "bRawCandidate",
           "description": "Apply ASCAT Supporting Information Eq. S8 to estimate minor-allele copy number for each candidate and segment."
         },
         {
           "type": "formula",
-          "expr": "(datum.rhoCandidate - 1 + pow(2, datum.logRMean / gamma) * (1 - datum.bafMean) * (2 * (1 - datum.rhoCandidate) + datum.rhoCandidate * datum.psiCandidate)) / datum.rhoCandidate",
+          "expr": "(datum.rhoCandidate - 1 + datum.copyNumberRatio * (1 - datum.bafMean) * (2 * (1 - datum.rhoCandidate) + datum.rhoCandidate * datum.psiCandidate)) / datum.rhoCandidate",
           "as": "aRawCandidate",
           "description": "Apply ASCAT Supporting Information Eq. S7 to estimate major-allele copy number when both alleles are included in the fit."
         },
         {
           "type": "formula",
-          "expr": "max(0, round(datum.bRawCandidate))",
-          "as": "nMinorCandidate",
-          "description": "Round each candidate's raw minor-allele estimate to a nonnegative integer copy number."
-        },
-        {
-          "type": "formula",
-          "expr": "max(0, round(datum.aRawCandidate))",
-          "as": "nMajorCandidate",
-          "description": "Round each candidate's raw major-allele estimate to a nonnegative integer copy number."
-        },
-        {
-          "type": "formula",
-          "expr": "(pow(datum.bRawCandidate - datum.nMinorCandidate, 2) + (fitBothAlleles ? pow(datum.aRawCandidate - datum.nMajorCandidate, 2) : 0)) * datum.fitWeight",
+          "expr": "(pow(datum.bRawCandidate - max(0, round(datum.bRawCandidate)), 2) + (fitBothAlleles ? pow(datum.aRawCandidate - max(0, round(datum.aRawCandidate)), 2) : 0)) * datum.fitWeight",
           "as": "errorSquaredWeighted",
           "description": "Evaluate uncapped squared distance to nonnegative integers using the minor allele alone or both alleles, weighted by ASCAT's probe-based run weight."
         },

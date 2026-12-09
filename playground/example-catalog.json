@@ -19,6 +19,25 @@
     ]
   },
   {
+    "id": "docs/examples/generic/mouse-brain-cell-atlas",
+    "title": "Mouse Brain Cell Atlas with MERFISH",
+    "description": "Mouse Brain Cell Atlas with MERFISH",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Examples / Generic",
+    "specPath": "examples/docs/examples/generic/mouse-brain-cell-atlas.json",
+    "specUrl": "/docs/example-specs/docs/examples/generic/mouse-brain-cell-atlas.json",
+    "screenshotPath": "examples/docs/examples/generic/mouse-brain-cell-atlas.png",
+    "screenshotUrl": "/docs/example-specs/docs/examples/generic/mouse-brain-cell-atlas.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Mouse Brain Cell Atlas with MERFISH",
+        "url": "https://genomespy.app/docs/examples/generic/mouse-brain-cell-atlas/"
+      }
+    ]
+  },
+  {
     "id": "docs/examples/generic/upsetr-mutations",
     "title": "UpSetR-style five-set mutation intersections",
     "description": "UpSetR-style five-set mutation intersections",
@@ -95,6 +114,25 @@
     ]
   },
   {
+    "id": "docs/examples/genomic-data/chromhmm-epilogos",
+    "title": "ChromHMM and Epilogos at Gata4",
+    "description": "ChromHMM and Epilogos at Gata4",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Examples / Genomic Data",
+    "specPath": "examples/docs/examples/genomic-data/chromhmm-epilogos.json",
+    "specUrl": "/docs/example-specs/docs/examples/genomic-data/chromhmm-epilogos.json",
+    "screenshotPath": "examples/docs/examples/genomic-data/chromhmm-epilogos.png",
+    "screenshotUrl": "/docs/example-specs/docs/examples/genomic-data/chromhmm-epilogos.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "ChromHMM and Epilogos at Gata4",
+        "url": "https://genomespy.app/docs/examples/genomic-data/chromhmm-epilogos/"
+      }
+    ]
+  },
+  {
     "id": "docs/examples/genomic-data/cytobands",
     "title": "Chromosome Ideogram from Cytobands",
     "description": "Chromosome Ideogram from Cytobands",
@@ -132,7 +170,7 @@
       },
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_4"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_5"
       }
     ]
   },
@@ -155,7 +193,7 @@
       },
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_5"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_6"
       }
     ]
   },
@@ -369,6 +407,25 @@
       {
         "title": "TCGA Ovarian Cancer GISTIC2 Copy-Number Landscape",
         "url": "https://genomespy.app/docs/examples/genomic-data/tcga-ov-gistic/"
+      }
+    ]
+  },
+  {
+    "id": "docs/examples/genomic-data/sell-promoter-enhancer",
+    "title": "The SELL promoter–enhancer contact",
+    "description": "The SELL promoter–enhancer contact",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Examples / Genomic Data",
+    "specPath": "examples/docs/examples/genomic-data/sell-promoter-enhancer.json",
+    "specUrl": "/docs/example-specs/docs/examples/genomic-data/sell-promoter-enhancer.json",
+    "screenshotPath": "examples/docs/examples/genomic-data/sell-promoter-enhancer.png",
+    "screenshotUrl": "/docs/example-specs/docs/examples/genomic-data/sell-promoter-enhancer.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "SELL Promoter–Enhancer Contact",
+        "url": "https://genomespy.app/docs/examples/genomic-data/sell-promoter-enhancer/"
       }
     ]
   },
@@ -867,6 +924,25 @@
     ]
   },
   {
+    "id": "docs/grammar/conditional-encoding/paired-scatterplots",
+    "title": "Brush paired scatterplots",
+    "description": "Brush paired scatterplots",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Conditional Encoding",
+    "specPath": "examples/docs/grammar/conditional-encoding/paired-scatterplots.json",
+    "specUrl": "/docs/example-specs/docs/grammar/conditional-encoding/paired-scatterplots.json",
+    "screenshotPath": null,
+    "screenshotUrl": null,
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Conditional Encoding",
+        "url": "https://genomespy.app/docs/grammar/conditional-encoding/#linking-different-embeddings"
+      }
+    ]
+  },
+  {
     "id": "docs/grammar/config/theme",
     "title": "Built-in FiveThirtyEight theme example.",
     "description": "Built-in FiveThirtyEight theme example.",
@@ -901,6 +977,25 @@
       {
         "title": "Global Config, Themes, and Styles",
         "url": "https://genomespy.app/docs/grammar/config/#quick-example"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/data/eager/bed-item-colors",
+    "title": "BED item colors with a fallback",
+    "description": "BED item colors with a fallback",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Data / Eager",
+    "specPath": "examples/docs/grammar/data/eager/bed-item-colors.json",
+    "specUrl": "/docs/example-specs/docs/grammar/data/eager/bed-item-colors.json",
+    "screenshotPath": null,
+    "screenshotUrl": null,
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Eager Data Sources",
+        "url": "https://genomespy.app/docs/grammar/data/eager/#item-colors"
       }
     ]
   },
@@ -957,7 +1052,7 @@
     "documentation": [
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_8"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_9"
       }
     ]
   },
@@ -976,7 +1071,7 @@
     "documentation": [
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_7"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_8"
       }
     ]
   },
@@ -995,7 +1090,7 @@
     "documentation": [
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_6"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_7"
       }
     ]
   },
@@ -1014,7 +1109,7 @@
     "documentation": [
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_3"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_4"
       }
     ]
   },
@@ -1034,6 +1129,48 @@
       {
         "title": "Lazy Data Sources",
         "url": "https://genomespy.app/docs/grammar/data/lazy/#example_1"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/data/lazy/hic-triangle-track",
+    "title": "Contact map from a .hic file",
+    "description": "Contact map from a .hic file",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Data / Lazy",
+    "specPath": "examples/docs/grammar/data/lazy/hic-triangle-track.json",
+    "specUrl": "/docs/example-specs/docs/grammar/data/lazy/hic-triangle-track.json",
+    "screenshotPath": "examples/docs/grammar/data/lazy/hic-triangle-track.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/data/lazy/hic-triangle-track.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Lazy Data Sources",
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_3"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/data/lazy/higlass-triangle-track",
+    "title": "Hi-C triangle track",
+    "description": "Hi-C triangle track",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Data / Lazy",
+    "specPath": "examples/docs/grammar/data/lazy/higlass-triangle-track.json",
+    "specUrl": "/docs/example-specs/docs/grammar/data/lazy/higlass-triangle-track.json",
+    "screenshotPath": "examples/docs/grammar/data/lazy/higlass-triangle-track.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/data/lazy/higlass-triangle-track.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Lazy Data Sources",
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#triangle-track"
+      },
+      {
+        "title": "Raster",
+        "url": "https://genomespy.app/docs/grammar/mark/raster/#triangle-tracks"
       }
     ]
   },
@@ -1071,7 +1208,26 @@
     "documentation": [
       {
         "title": "Lazy Data Sources",
-        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_9"
+        "url": "https://genomespy.app/docs/grammar/data/lazy/#example_10"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/data/lazy/higlass-contact-map",
+    "title": "Zoomable Hi-C contact map",
+    "description": "Zoomable Hi-C contact map",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Data / Lazy",
+    "specPath": "examples/docs/grammar/data/lazy/higlass-contact-map.json",
+    "specUrl": "/docs/example-specs/docs/grammar/data/lazy/higlass-contact-map.json",
+    "screenshotPath": "examples/docs/grammar/data/lazy/higlass-contact-map.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/data/lazy/higlass-contact-map.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Raster",
+        "url": "https://genomespy.app/docs/grammar/mark/raster/#rectangular-contact-map"
       }
     ]
   },
@@ -1485,6 +1641,44 @@
       {
         "title": "Point",
         "url": "https://genomespy.app/docs/grammar/mark/point/#plenty-of-points"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/mark/raster/raster-mark",
+    "title": "A raster tile with six cells",
+    "description": "A raster tile with six cells",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Mark / Raster",
+    "specPath": "examples/docs/grammar/mark/raster/raster-mark.json",
+    "specUrl": "/docs/example-specs/docs/grammar/mark/raster/raster-mark.json",
+    "screenshotPath": "examples/docs/grammar/mark/raster/raster-mark.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/mark/raster/raster-mark.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Raster",
+        "url": "https://genomespy.app/docs/grammar/mark/raster/"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/mark/raster/sequence-strips",
+    "title": "Sequence alignment as raster strips",
+    "description": "Sequence alignment as raster strips",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Mark / Raster",
+    "specPath": "examples/docs/grammar/mark/raster/sequence-strips.json",
+    "specUrl": "/docs/example-specs/docs/grammar/mark/raster/sequence-strips.json",
+    "screenshotPath": "examples/docs/grammar/mark/raster/sequence-strips.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/mark/raster/sequence-strips.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Raster",
+        "url": "https://genomespy.app/docs/grammar/mark/raster/#sequence-strips"
       }
     ]
   },
@@ -2299,6 +2493,25 @@
     ]
   },
   {
+    "id": "docs/grammar/transform/weather-frequency",
+    "title": "Seattle weather types ordered by frequency",
+    "description": "Seattle weather types ordered by frequency",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Transform",
+    "specPath": "examples/docs/grammar/transform/weather-frequency.json",
+    "specUrl": "/docs/example-specs/docs/grammar/transform/weather-frequency.json",
+    "screenshotPath": "examples/docs/grammar/transform/weather-frequency.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/transform/weather-frequency.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Values",
+        "url": "https://genomespy.app/docs/grammar/transform/values/#ordering-bars-by-frequency"
+      }
+    ]
+  },
+  {
     "id": "docs/grammar/transform/aggregate/aggregate-min-max",
     "title": "Aggregate transform example calculating min and max.",
     "description": "Aggregate transform example calculating min and max.",
@@ -2319,8 +2532,8 @@
   },
   {
     "id": "docs/grammar/transform/aggregate/aggregate-boxplot",
-    "title": "Aggregate-driven boxplot of penguin body mass by species.",
-    "description": "Aggregate-driven boxplot of penguin body mass by species.",
+    "title": "Penguin Body Mass Boxplot",
+    "description": "Penguin Body Mass Boxplot",
     "sourceGroup": "docs",
     "sourceLabel": "Docs",
     "category": "Grammar / Transform / Aggregate",
@@ -2333,6 +2546,25 @@
       {
         "title": "Aggregate",
         "url": "https://genomespy.app/docs/grammar/transform/aggregate/#building-boxplot-statistics"
+      }
+    ]
+  },
+  {
+    "id": "docs/grammar/transform/categorical-coverage/frequency",
+    "title": "Chromatin-state frequencies across samples",
+    "description": "Chromatin-state frequencies across samples",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Transform / Categorical Coverage",
+    "specPath": "examples/docs/grammar/transform/categorical-coverage/frequency.json",
+    "specUrl": "/docs/example-specs/docs/grammar/transform/categorical-coverage/frequency.json",
+    "screenshotPath": null,
+    "screenshotUrl": null,
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Categorical coverage",
+        "url": "https://genomespy.app/docs/grammar/transform/categorical-coverage/#state-frequency-example"
       }
     ]
   },
@@ -2508,6 +2740,25 @@
     ]
   },
   {
+    "id": "docs/grammar/transform/lookup/gwas-manhattan",
+    "title": "Synthetic GWAS Manhattan plot",
+    "description": "Synthetic GWAS Manhattan plot",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Transform / Lookup",
+    "specPath": "examples/docs/grammar/transform/lookup/gwas-manhattan.json",
+    "specUrl": "/docs/example-specs/docs/grammar/transform/lookup/gwas-manhattan.json",
+    "screenshotPath": "examples/docs/grammar/transform/lookup/gwas-manhattan.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/transform/lookup/gwas-manhattan.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Lookup",
+        "url": "https://genomespy.app/docs/grammar/transform/lookup/#color-points-by-chromosome"
+      }
+    ]
+  },
+  {
     "id": "docs/grammar/transform/measure-text/measure-text-table",
     "title": "Measure text widths in a table-like layout.",
     "description": "Measure text widths in a table-like layout.",
@@ -2603,6 +2854,25 @@
     ]
   },
   {
+    "id": "docs/grammar/transform/stack/diverging",
+    "title": "Signed contributions by group",
+    "description": "Signed contributions by group",
+    "sourceGroup": "docs",
+    "sourceLabel": "Docs",
+    "category": "Grammar / Transform / Stack",
+    "specPath": "examples/docs/grammar/transform/stack/diverging.json",
+    "specUrl": "/docs/example-specs/docs/grammar/transform/stack/diverging.json",
+    "screenshotPath": "examples/docs/grammar/transform/stack/diverging.png",
+    "screenshotUrl": "/docs/example-specs/docs/grammar/transform/stack/diverging.png",
+    "sourceMode": "shared-example",
+    "documentation": [
+      {
+        "title": "Stack",
+        "url": "https://genomespy.app/docs/grammar/transform/stack/#diverging-bars"
+      }
+    ]
+  },
+  {
     "id": "docs/grammar/transform/stack/stacked-bar-plot",
     "title": "Stacked bar plot example.",
     "description": "Stacked bar plot example.",
@@ -2639,6 +2909,20 @@
         "url": "https://genomespy.app/docs/grammar/transform/window/#example"
       }
     ]
+  },
+  {
+    "id": "core/complex/merfish-full-section-yearbook",
+    "title": "Whole-Brain MERFISH Section Yearbook",
+    "description": "Whole-Brain MERFISH Section Yearbook",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Complex",
+    "specPath": "examples/core/complex/merfish-full-section-yearbook.json",
+    "specUrl": "/docs/example-specs/core/complex/merfish-full-section-yearbook.json",
+    "screenshotPath": "examples/core/complex/merfish-full-section-yearbook.png",
+    "screenshotUrl": "/docs/example-specs/core/complex/merfish-full-section-yearbook.png",
+    "sourceMode": "shared-example",
+    "documentation": []
   },
   {
     "id": "core/config/config-scoped-view",
@@ -2963,6 +3247,20 @@
     "documentation": []
   },
   {
+    "id": "core/layout/zoom-driven-visibility",
+    "title": "Zoom to reveal the sequence track",
+    "description": "Zoom to reveal the sequence track",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Layout",
+    "specPath": "examples/core/layout/zoom-driven-visibility.json",
+    "specUrl": "/docs/example-specs/core/layout/zoom-driven-visibility.json",
+    "screenshotPath": "examples/core/layout/zoom-driven-visibility.png",
+    "screenshotUrl": "/docs/example-specs/core/layout/zoom-driven-visibility.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
     "id": "core/layout/grid/scrollable_viewport2",
     "title": "A grid view inside a scrollable viewport",
     "description": "A grid view inside a scrollable viewport",
@@ -3201,6 +3499,20 @@
     "documentation": []
   },
   {
+    "id": "core/lazy-data/higlass-raster-lens",
+    "title": "Hi-C comparison lens",
+    "description": "Hi-C comparison lens",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Lazy Data",
+    "specPath": "examples/core/lazy-data/higlass-raster-lens.json",
+    "specUrl": "/docs/example-specs/core/lazy-data/higlass-raster-lens.json",
+    "screenshotPath": "examples/core/lazy-data/higlass-raster-lens.png",
+    "screenshotUrl": "/docs/example-specs/core/lazy-data/higlass-raster-lens.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
     "id": "core/lazy-data/bigwig",
     "title": "Lazy BigWig GC content",
     "description": "Lazy BigWig GC content",
@@ -3225,6 +3537,34 @@
     "specUrl": "/docs/example-specs/core/lazy-data/indexed_fasta.json",
     "screenshotPath": "examples/core/lazy-data/indexed_fasta.png",
     "screenshotUrl": "/docs/example-specs/core/lazy-data/indexed_fasta.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
+    "id": "core/lazy-data/higlass-raster-mirrored",
+    "title": "Mirrored Hi-C contact maps",
+    "description": "Mirrored Hi-C contact maps",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Lazy Data",
+    "specPath": "examples/core/lazy-data/higlass-raster-mirrored.json",
+    "specUrl": "/docs/example-specs/core/lazy-data/higlass-raster-mirrored.json",
+    "screenshotPath": "examples/core/lazy-data/higlass-raster-mirrored.png",
+    "screenshotUrl": "/docs/example-specs/core/lazy-data/higlass-raster-mirrored.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
+    "id": "core/legends/log-gradient",
+    "title": "Adaptive ticks on log gradient legends",
+    "description": "Adaptive ticks on log gradient legends",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Legends",
+    "specPath": "examples/core/legends/log-gradient.json",
+    "specUrl": "/docs/example-specs/core/legends/log-gradient.json",
+    "screenshotPath": "examples/core/legends/log-gradient.png",
+    "screenshotUrl": "/docs/example-specs/core/legends/log-gradient.png",
     "sourceMode": "shared-example",
     "documentation": []
   },
@@ -3351,20 +3691,6 @@
     "specUrl": "/docs/example-specs/core/legends/linear-gradient.json",
     "screenshotPath": "examples/core/legends/linear-gradient.png",
     "screenshotUrl": "/docs/example-specs/core/legends/linear-gradient.png",
-    "sourceMode": "shared-example",
-    "documentation": []
-  },
-  {
-    "id": "core/legends/log-gradient",
-    "title": "Legend test case for a logarithmic color scale.",
-    "description": "Legend test case for a logarithmic color scale.",
-    "sourceGroup": "core",
-    "sourceLabel": "Core",
-    "category": "Legends",
-    "specPath": "examples/core/legends/log-gradient.json",
-    "specUrl": "/docs/example-specs/core/legends/log-gradient.json",
-    "screenshotPath": "examples/core/legends/log-gradient.png",
-    "screenshotUrl": "/docs/example-specs/core/legends/log-gradient.png",
     "sourceMode": "shared-example",
     "documentation": []
   },
@@ -3747,6 +4073,20 @@
     "documentation": []
   },
   {
+    "id": "core/raster/msa",
+    "title": "Multiple Sequence Alignment with Raster Strips",
+    "description": "Multiple Sequence Alignment with Raster Strips",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Raster",
+    "specPath": "examples/core/raster/msa.json",
+    "specUrl": "/docs/example-specs/core/raster/msa.json",
+    "screenshotPath": "examples/core/raster/msa.png",
+    "screenshotUrl": "/docs/example-specs/core/raster/msa.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
     "id": "core/renderer/canvas-dense-points",
     "title": "Canvas renderer dense points",
     "description": "Canvas renderer dense points",
@@ -4065,6 +4405,20 @@
     "specUrl": "/docs/example-specs/core/scales/large_genome_test.json",
     "screenshotPath": "examples/core/scales/large_genome_test.png",
     "screenshotUrl": "/docs/example-specs/core/scales/large_genome_test.png",
+    "sourceMode": "shared-example",
+    "documentation": []
+  },
+  {
+    "id": "core/scales/reactive-padding",
+    "title": "Zoom-adaptive nucleotide spacing",
+    "description": "Zoom-adaptive nucleotide spacing",
+    "sourceGroup": "core",
+    "sourceLabel": "Core",
+    "category": "Scales",
+    "specPath": "examples/core/scales/reactive-padding.json",
+    "specUrl": "/docs/example-specs/core/scales/reactive-padding.json",
+    "screenshotPath": "examples/core/scales/reactive-padding.png",
+    "screenshotUrl": "/docs/example-specs/core/scales/reactive-padding.png",
     "sourceMode": "shared-example",
     "documentation": []
   },

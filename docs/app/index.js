@@ -1,5 +1,4 @@
-import { X as e, at as t, dt as n, lt as r, ot as i, t as a } from "./src-BLIo1n5a.js";
-import { n as o, t as s } from "./ref-Domz-mHJ.js";
+import { U as e, dt as t, gt as n, l as r, mt as i, n as a, t as o, ut as s } from "./ref-Ce54NrlX.js";
 //#region index.js
 function c() {
 	let e = document.querySelector("meta[name='base_url']").getAttribute("content");
@@ -8,20 +7,20 @@ function c() {
 function l(e) {
 	return /^(?:[a-z]+:|\/)/i.test(e) ? e : c() + "/" + e;
 }
-async function u(e, t, n, r, i) {
+async function u(e, t, n, i, a) {
 	let o = l("example-specs/"), s = /* @__PURE__ */ new Set(), c = (e) => {
 		s.add(e);
 	};
 	try {
-		if (t.baseUrl = t.baseUrl || (n ? l(n) : o), r === "core") return await a(e, t, { onError: c });
-		if (r === "app") {
-			let { appStyles: n, embed: r } = await import("./appEmbedRuntime-1KvZrnBn.js");
-			return await i(n), await r(e, t, {
+		if (t.baseUrl = t.baseUrl || (n ? l(n) : o), i === "core") return await r(e, t, { onError: c });
+		if (i === "app") {
+			let { appStyles: n, embed: r } = await import("./appEmbedRuntime-DjFQcvHo.js");
+			return await a(n), await r(e, t, {
 				embedMode: "embedded",
 				onError: c
 			});
 		}
-		throw Error(`Unknown GenomeSpy embed runtime: ${r}`);
+		throw Error(`Unknown GenomeSpy embed runtime: ${i}`);
 	} catch (t) {
 		if (s.has(t)) return;
 		let n = document.createElement("pre");
@@ -35,7 +34,7 @@ function f(e) {
 		t.id = d, t.textContent = e, document.head.appendChild(t);
 	}
 }
-var p = class extends t {
+var p = class extends s {
 	static get styles() {
 		return n`
             .embed-links {
@@ -80,45 +79,45 @@ var p = class extends t {
 		};
 	}
 	constructor() {
-		super(), this.height = 300, this.specHidden = !1, this.baseUrl = void 0, this.playgroundUrl = void 0, this.pythonUrl = void 0, this.runtime = "core", this.embedRef = s(), this.appStyles = "", this.embedResult = void 0, this.observer = void 0, this.disconnected = !1, this.#e = !1;
+		super(), this.height = 300, this.specHidden = !1, this.baseUrl = void 0, this.playgroundUrl = void 0, this.pythonUrl = void 0, this.runtime = "core", this.embedRef = o(), this.appStyles = "", this.embedResult = void 0, this.observer = void 0, this.disconnected = !1, this.#e = !1;
 	}
 	render() {
-		let t = this.specHidden || this.#e, n = this.playgroundUrl || this.pythonUrl || t, a = this.specHidden ? "Show JSON specification" : "Hide JSON specification";
-		return r`
-            ${this.appStyles ? r`<style>
+		let n = this.specHidden || this.#e, r = this.playgroundUrl || this.pythonUrl || n, o = this.specHidden ? "Show JSON specification" : "Hide JSON specification";
+		return i`
+            ${this.appStyles ? i`<style>
                           ${this.appStyles}
-                      </style>` : i}
+                      </style>` : t}
             <div
                 class="embed-container"
-                style=${e({ height: this.height + "px" })}
-                ${o(this.embedRef)}
+                style=${e({ height: this.height === "auto" ? "auto" : this.height + "px" })}
+                ${a(this.embedRef)}
             ></div>
-            ${n ? r`
+            ${r ? i`
                           <div class="embed-links">
-                              ${t ? r`
+                              ${n ? i`
                                             <a
                                                 href="#"
                                                 @click=${(e) => {
 			this.#e = !0, this.specHidden = !this.specHidden, e.preventDefault();
 		}}
-                                                >${a}</a
+                                                >${o}</a
                                             >
-                                        ` : i}
-                              ${this.playgroundUrl && t ? r` - ` : i}
-                              ${this.playgroundUrl ? r`
+                                        ` : t}
+                              ${this.playgroundUrl && n ? i` - ` : t}
+                              ${this.playgroundUrl ? i`
                                             <a href=${this.playgroundUrl}
                                                 >Edit this example in
                                                 Playground</a
                                             >
-                                        ` : i}
-                              ${this.pythonUrl && (t || this.playgroundUrl) ? r` - ` : i}
-                              ${this.pythonUrl ? r`
+                                        ` : t}
+                              ${this.pythonUrl && (n || this.playgroundUrl) ? i` - ` : t}
+                              ${this.pythonUrl ? i`
                                             <a href=${this.pythonUrl}
                                                 >View Python example</a
                                             >
-                                        ` : i}
+                                        ` : t}
                           </div>
-                      ` : i}
+                      ` : t}
 
             <div
                 class="embed-spec"

@@ -4,10 +4,376 @@
         <loc>https://genomespy.app/docs/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/api/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/coordinates/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/editor-integration/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/embed-options/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/embedding/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/inspector/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/instance/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/AnalysisSampleParams/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/BinaryDatasetFormat/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/CategoryPointSelectionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/CategoryPointSnapshot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ColumnarDataset/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ComplexLocusEndpoint/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/CoordinateAssembly/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/CoordinateLocus/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DataLoadingApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DataLoadingEntry/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatasetApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatumSearch/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatumSearchMatch/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatumSearchOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatumSearchResult/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/DatumSearchTarget/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/EmbedDebugApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/EmbedEventApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/EmbedOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/EmbedResult/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/FontCatalogEntry/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ImageExportApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ImageExportOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/InsertViewOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/IntervalSelectionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/IntervalSnapshot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/MarkEvent/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/MarkHit/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/MarksApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/MoveViewOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/NativeEvent/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ParamApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ParamNamespace/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/RasterExportOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/RasterExportResult/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/RecordPointSelectionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/RecordPointSnapshot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ScaleResolutionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ScaleResolutionEvent/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SearchSource/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SearchableView/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SpecLocation/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgExportAnalysis/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgExportAnalysisOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgExportLayerInfo/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgExportOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgExportResult/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgRasterizationInfo/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgRasterizationOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/SvgRasterizationTargetInfo/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/TransformDataOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ViewApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ViewDataApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ViewHandle/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ViewLayoutBounds/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ViewVisibilityApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/interfaces/ZoomToOptions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/AnalysisTransformParams/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ComplexInterval/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ComplexIntervals/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/CoordinateInterval/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/CoordinateQueryResult/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/DataLoadingChange/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/EmbedFunction/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/IntervalEndpoint/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/NativeEventType/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ParamValue/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/PointSelectionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/PointSnapshot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ScaleResolutionEventType/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ScaleResolutionListener/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/SelectionApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/SelectionSnapshot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ViewAddress/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ViewHandleType/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ViewMutationApi/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/reference/type-aliases/ViewVisibilityOverride/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/runtime-state/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/search/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/api/views/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/generic/clustered-heatmap/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/generic/mouse-brain-cell-atlas/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/generic/upsetr-mutations/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/ascat-algorithm/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/ascat/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/bam-read-alignments/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/bpreveal-pisa-matrix/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/bpreveal-pisa-squid/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/chromhmm-epilogos/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/clinvar-variants/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/cytobands/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/dynseq-spi1-bqtl/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/gencode-gff3-gene-annotations/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/genome-browser/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/hcc1954-sv-cnv/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/indexed-fasta-six-frame-translation/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/lambda-phage-gene-map/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/multiple-sequence-alignment/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/pik3ca-tcga-brca-lollipop/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/refseq-genes/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/sashimi-plot/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/sell-promoter-enhancer/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/examples/genomic-data/tcga-ov-gistic/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/genomic-data/examples/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/genomic-data/genomic-coordinates/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/getting-started/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/axis/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/composition/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/composition/concat/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/composition/layer/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/composition/multiscale/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/composition/surround/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/conditional-encoding/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/config/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/data/</loc>
@@ -22,6 +388,60 @@
         <loc>https://genomespy.app/docs/grammar/data/multi-url/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/grammar/expressions/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/facet/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/genomic-coordinates/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/import/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/legend/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/arrow/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/link/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/point/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/raster/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/rect/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/rule/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/text/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/mark/tick/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/parameters/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/projection/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/scale/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/title/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/grammar/transform/</loc>
       </url>
       <url>
@@ -34,7 +454,13 @@
         <loc>https://genomespy.app/docs/grammar/transform/branch/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/grammar/transform/categorical-coverage/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/grammar/transform/collect/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/transform/coordinate-lookup/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/coverage/</loc>
@@ -52,13 +478,10 @@
         <loc>https://genomespy.app/docs/grammar/transform/displace2d/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/grammar/transform/filter/</loc>
-      </url>
-      <url>
         <loc>https://genomespy.app/docs/grammar/transform/filter-scored-labels/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/grammar/transform/flatten/</loc>
+        <loc>https://genomespy.app/docs/grammar/transform/filter/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/flatten-cigar/</loc>
@@ -73,19 +496,22 @@
         <loc>https://genomespy.app/docs/grammar/transform/flatten-sequence/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/grammar/transform/flatten/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/grammar/transform/formula/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/identifier/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/grammar/transform/joinaggregate/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/grammar/transform/linearize-genomic-coordinate/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/lookup/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/transform/coordinate-lookup/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/measure-text/</loc>
@@ -95,6 +521,9 @@
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/project/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/grammar/transform/publish/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/grammar/transform/regex-extract/</loc>
@@ -118,201 +547,33 @@
         <loc>https://genomespy.app/docs/grammar/transform/window/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/grammar/mark/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/arrow/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/link/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/point/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/rect/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/rule/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/tick/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/mark/text/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/conditional-encoding/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/composition/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/composition/concat/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/composition/layer/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/composition/surround/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/facet/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/composition/multiscale/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/scale/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/genomic-coordinates/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/axis/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/title/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/legend/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/config/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/import/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/expressions/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/grammar/parameters/</loc>
-      </url>
-      <url>
         <loc>https://genomespy.app/docs/grammar/types/</loc>
+      </url>
+      <url>
+        <loc>https://genomespy.app/docs/license/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/sample-collections/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/sample-collections/visualizing/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/sample-collections/sample-view-parameters/</loc>
-      </url>
-      <url>
         <loc>https://genomespy.app/docs/sample-collections/aggregating-samples/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/sample-collections/metadata-sources/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/sample-collections/app-features/</loc>
       </url>
       <url>
         <loc>https://genomespy.app/docs/sample-collections/analyzing/</loc>
       </url>
       <url>
+        <loc>https://genomespy.app/docs/sample-collections/app-features/</loc>
+      </url>
+      <url>
         <loc>https://genomespy.app/docs/sample-collections/importing-metadata/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/api/</loc>
+        <loc>https://genomespy.app/docs/sample-collections/metadata-sources/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/api/reference/</loc>
+        <loc>https://genomespy.app/docs/sample-collections/sample-view-parameters/</loc>
       </url>
       <url>
-        <loc>https://genomespy.app/docs/api/embedding/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/views/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/runtime-state/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/coordinates/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/search/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/inspector/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/instance/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/embed-options/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/api/editor-integration/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/cytobands/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/indexed-fasta-six-frame-translation/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/refseq-genes/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/gencode-gff3-gene-annotations/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/lambda-phage-gene-map/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/ascat/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/ascat-algorithm/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/hcc1954-sv-cnv/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/tcga-ov-gistic/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/sashimi-plot/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/bpreveal-pisa-squid/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/bpreveal-pisa-matrix/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/pik3ca-tcga-brca-lollipop/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/dynseq-spi1-bqtl/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/clinvar-variants/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/bam-read-alignments/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/multiple-sequence-alignment/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/genomic-data/genome-browser/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/generic/clustered-heatmap/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/examples/generic/upsetr-mutations/</loc>
-      </url>
-      <url>
-        <loc>https://genomespy.app/docs/license/</loc>
+        <loc>https://genomespy.app/docs/sample-collections/visualizing/</loc>
       </url>
 </urlset>

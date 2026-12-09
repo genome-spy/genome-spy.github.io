@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://genomespy.app/docs/grammar/transform/values/">
       
       
+      
+      
         <link rel="prev" href="../stack/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="zensical-0.0.51">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -32,12 +36,13 @@
       
         
       
-      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.62c9b9cc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.66234c7e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -60,7 +65,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/api-reference.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -83,14 +88,14 @@
   
 
 
-<meta name="description" content="The &quot;values&quot; transform projects a field into an array parameter while passing all input rows onward. For example, it can load precomputed cluster boundaries from a file or publish boundaries calculated from metadata for an index scale&#x27;s gapPositions." />
-<meta property="og:description" content="The &quot;values&quot; transform projects a field into an array parameter while passing all input rows onward. For example, it can load precomputed cluster boundaries from a file or publish boundaries calculated from metadata for an index scale&#x27;s gapPositions." />
+<meta name="description" content="The values transform collects a field&#x27;s values into a read-only array parameter. The input rows continue through the pipeline." />
+<meta property="og:description" content="The values transform collects a field&#x27;s values into a read-only array parameter. The input rows continue through the pipeline." />
 
 <meta property="og:site_name" content="GenomeSpy Docs" />
 
-<meta property="og:image" content="https:&#x2f;&#x2f;genomespy.app&#x2f;docs&#x2f;example-specs&#x2f;docs&#x2f;grammar&#x2f;transform&#x2f;branch-values.png" />
+<meta property="og:image" content="https:&#x2f;&#x2f;genomespy.app&#x2f;docs&#x2f;example-specs&#x2f;docs&#x2f;grammar&#x2f;transform&#x2f;weather-frequency.png" />
 <meta property="og:image:type" content="image/png" />
-<meta property="og:image:alt" content="A branch publishes cluster boundaries without filtering heatmap cells. The slider selects boundaries by strength." />
+<meta property="og:image:alt" content="Seattle weather types ordered by frequency" />
 
 
   </head>
@@ -108,14 +113,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#values" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -133,9 +135,10 @@
   <img src="../../../img/bowtie.svg" alt="GenomeSpy Docs">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -160,7 +163,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
     
   
 </form>
@@ -173,9 +176,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -189,7 +193,7 @@
         <a href="https://github.com/genome-spy/genome-spy" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -234,7 +238,7 @@
       <a href="https://github.com/genome-spy/genome-spy" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -341,6 +345,8 @@
       
         
       
+        
+      
     
     
     
@@ -376,20 +382,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Grammar
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -442,20 +449,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Data Input
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -479,10 +487,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -506,10 +514,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -533,18 +541,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -556,6 +565,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -655,20 +670,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Transform
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -692,10 +708,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -719,10 +735,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -746,10 +762,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../categorical-coverage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Categorical coverage
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -773,10 +816,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -800,10 +843,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -827,10 +870,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -854,10 +897,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -881,10 +924,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -908,10 +951,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -935,10 +978,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -962,10 +1005,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -989,10 +1032,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1016,10 +1059,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1043,10 +1086,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1070,10 +1113,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1097,10 +1140,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1124,10 +1167,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1151,10 +1194,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../joinaggregate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Join Aggregate
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1178,10 +1248,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1205,10 +1275,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1232,10 +1302,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1259,10 +1329,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1286,10 +1356,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1313,10 +1383,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Publish
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1340,10 +1437,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1367,10 +1464,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1394,10 +1491,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1421,10 +1518,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1448,10 +1545,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -1535,20 +1632,71 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#loading-precomputed-values" class="md-nav__link">
+    <nav class="md-nav" aria-label="Output parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-output" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Loading precomputed values
+        Local output
       </span>
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#sharing-an-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sharing an output
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Updates
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Examples">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ordering-bars-by-frequency" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ordering bars by frequency
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#deriving-cuts-in-a-branch" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1556,6 +1704,11 @@
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1566,10 +1719,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1593,18 +1746,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1614,6 +1768,8 @@
       
         
           
+        
+      
         
       
         
@@ -1665,20 +1821,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Graphical Marks
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1702,10 +1859,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1729,10 +1886,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1756,10 +1913,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mark/raster/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Raster
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -1783,10 +1967,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1810,10 +1994,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1837,10 +2021,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1864,18 +2048,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1899,10 +2084,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1959,20 +2144,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   View Composition
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1996,10 +2182,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2023,10 +2209,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2050,10 +2236,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2077,10 +2263,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2104,18 +2290,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2139,10 +2326,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../projection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Projection
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -2166,10 +2380,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2193,10 +2407,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2220,10 +2434,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2247,10 +2461,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2274,10 +2488,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2301,10 +2515,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2328,10 +2542,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2355,10 +2569,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2382,10 +2596,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2453,20 +2668,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Working with Sample Collections
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2490,10 +2706,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2517,10 +2733,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2544,10 +2760,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2571,10 +2787,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2598,10 +2814,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2625,10 +2841,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2652,10 +2868,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2729,20 +2946,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   JavaScript API
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2766,10 +2984,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2793,10 +3011,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2820,10 +3038,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2847,10 +3065,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2874,10 +3092,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2901,10 +3119,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2928,10 +3146,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2955,10 +3173,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2982,10 +3200,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3009,10 +3227,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3029,6 +3248,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -3106,20 +3331,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Examples
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3143,10 +3369,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3170,10 +3396,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3197,10 +3423,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3224,10 +3450,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3251,10 +3477,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3278,10 +3504,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3305,10 +3531,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3332,10 +3558,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3359,10 +3585,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3386,10 +3612,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../examples/genomic-data/sell-promoter-enhancer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SELL Promoter–Enhancer Contact
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -3413,10 +3666,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3440,10 +3693,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3467,10 +3720,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3494,10 +3747,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3521,10 +3774,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3548,10 +3801,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3575,10 +3828,37 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../examples/genomic-data/chromhmm-epilogos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  ChromHMM and Epilogos at Gata4
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
   
   
   
@@ -3602,10 +3882,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3629,10 +3909,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3656,10 +3936,38 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../examples/generic/mouse-brain-cell-atlas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mouse Brain Cell Atlas with MERFISH
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3751,20 +4059,71 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#loading-precomputed-values" class="md-nav__link">
+    <nav class="md-nav" aria-label="Output parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-output" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Loading precomputed values
+        Local output
       </span>
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#sharing-an-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sharing an output
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Updates
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Examples">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ordering-bars-by-frequency" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ordering bars by frequency
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#deriving-cuts-in-a-branch" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3772,6 +4131,11 @@
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -3787,104 +4151,131 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
     <a href="https://github.com/genome-spy/genome-spy/edit/master/docs/grammar/transform/values.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+      <span aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+      </span>
+      <span class="md-visually-hidden">Edit this page</span>
     </a>
   
   
 
 
 <h1 id="values">Values<a class="headerlink" href="#values" title="Permanent link">&para;</a></h1>
-<p>The <code>"values"</code> transform projects a field into an array parameter while passing
-all input rows onward. For example, it can load precomputed cluster boundaries
-from a file or publish boundaries calculated from metadata for an index scale's
-<a href="../../scale/#grouping-gaps"><code>gapPositions</code></a>.</p>
+<p>The <code>values</code> transform collects a field's values into a read-only array
+parameter. The input rows continue through the pipeline.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <dl>
 <dt><code>description</code></dt>
-<dd>
-<p>Type: string</p>
-<p>A description of the transform step. Can be used for documentation and agent context.</p>
+<dd>Type: string<p>A description of the transform step. Can be used for documentation and agent context.</p>
 </dd>
 <dt><code>field</code> <span class="required">Required</span></dt>
-<dd>
-<p>Type: string (field name)</p>
-<p>Field whose scalar values form the output array, preserving order and duplicates.</p>
+<dd>Type: string (field name)<p>Field whose scalar values form the output array, preserving order and duplicates.</p>
 </dd>
 <dt><code>param</code> <span class="required">Required</span></dt>
-<dd>
-<p>Type: string | object</p>
-<p>Publishes the array as a read-only parameter.</p>
+<dd>Type: string | object<p>Publishes the array as a read-only parameter.</p>
 <p>A string such as <code>"categories"</code> creates the output in this view. Use <code>{ "name": "categories", "push": "outer" }</code> to publish into the nearest ancestor that declares <code>{ "name": "categories" }</code> in its <code>params</code>. The ancestor declaration accepts only <code>name</code> and an optional <code>description</code>.</p>
 <p>Claimed outputs are read-only and start with an empty array when the producer view is constructed. Each output has exactly one producer.</p>
 </dd>
 </dl>
 <h2 id="output-parameters">Output parameters<a class="headerlink" href="#output-parameters" title="Permanent link">&para;</a></h2>
-<p>A string <code>param</code> declares a read-only parameter in the owning view's scope.
-Do not also declare that local output in <code>params</code>. Descendant views can read
-the output in expressions.</p>
-<p>To share a child transform's output with its ancestors and siblings, declare
-<code>{ "name": "categories" }</code> in the common ancestor's <code>params</code>
-and use <code>"param": { "name": "categories", "push": "outer" }</code> on the transform.
-This claims the nearest ancestor declaration with that name. The declaration
-accepts only <code>name</code> and an optional <code>description</code>, and cannot also receive
-updates from interactions or other pushed parameters. The transform makes it
-read-only, with exactly one producer. Its producer remains active when the
-child's presentation is hidden.</p>
-<p>Local outputs start as an immutable <code>[]</code>. A bare ancestor parameter starts as
-<code>null</code> and becomes <code>[]</code> when its child producer is constructed. Declare it before
-dependent parent expression parameters, and make those expressions tolerate
-<code>null</code>, for example <code>categories ? length(categories) : 0</code>. Existing expressions
-continue observing the same parameter. A bare parameter without a producer
-remains an ordinary writable parameter.</p>
-<p>Construct the owner and its pushed producer together. A dynamically inserted
-subtree can contain both, but cannot claim a parameter on an already configured
-ancestor. Replace the producer's data to update the output; removing the producer
-requires disposing its owning composition as well.</p>
-<p>Each successfully completed input publishes an immutable array in input order,
-including duplicates. An empty result publishes <code>[]</code>, and unchanged arrays do
-not notify consumers again.
-Loading or processing failures retain the last successful value. Missing fields,
-non-scalar values, and non-finite numbers cause an error.</p>
-<p>Output parameters cannot be changed through the embedding API and are not saved
-in bookmarks. They can drive scale and visual expressions. Outputs used by
-another data source or transform follow ordinary reactive updates; there is no
-special ordering guarantee between independent pipelines.</p>
-<p>Avoid feeding an output back into the pipeline that produces it. Feedback can
-also pass through a lazy source's domain or layout, causing repeated loading or
-unstable updates. GenomeSpy does not detect these cycles.</p>
-<h2 id="loading-precomputed-values">Loading precomputed values<a class="headerlink" href="#loading-precomputed-values" title="Permanent link">&para;</a></h2>
-<p>A normal <a href="../../data/eager/">eager source</a> can load a table of cuts:</p>
+<h3 id="local-output">Local output<a class="headerlink" href="#local-output" title="Permanent link">&para;</a></h3>
+<p>Set <code>param</code> to a string naming the output. The transform declares the parameter
+in its view. Expressions in that view and its descendants can read the array by
+name. The array starts at <code>[]</code>.</p>
+<h3 id="sharing-an-output">Sharing an output<a class="headerlink" href="#sharing-an-output" title="Permanent link">&para;</a></h3>
+<p>To share the output, declare the desired parameter name in an ancestor's
+<code>params</code>. Set the transform's <code>param</code> to an object with the same <code>name</code> and
+<code>push</code> set to <code>"outer"</code>. The output belongs to the nearest ancestor that
+declares the name. That view and its descendants can read it in expressions.</p>
+<p>The ancestor parameter starts at <code>null</code> and becomes <code>[]</code> when the producer is
+created. Declare it before any parent expressions that read it, and handle
+<code>null</code> in those expressions. Create and dispose the owner and producer together.
+The producer stays active when its view is hidden.</p>
+<h3 id="updates">Updates<a class="headerlink" href="#updates" title="Permanent link">&para;</a></h3>
+<p>Each successful run publishes the field values in row order, including
+duplicates. The field must contain strings, booleans, or finite numbers. An
+empty result publishes <code>[]</code>. If loading or processing fails, the last successful
+array remains available.</p>
+<p>With lazy data, the array describes the last successfully loaded window, which
+can include prefetched data or summary bins. Feeding the output back into the
+pipeline that produces it can trigger repeated loads or updates.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<h3 id="ordering-bars-by-frequency">Ordering bars by frequency<a class="headerlink" href="#ordering-bars-by-frequency" title="Permanent link">&para;</a></h3>
+<p><code>values</code> publishes the ordered <code>weather</code> labels as <code>weatherOrder</code>. The x scale
+uses this array as its domain. Change <strong>Year</strong> from 2012 to 2013 to see sun move
+ahead of rain.</p>
+<p>An inferred domain keeps its active categories in first-seen order. It would
+keep rain ahead of sun in 2013 even after <code>collect</code> puts sun first in the rows.</p>
+<p><code>filter</code> selects the year's rows. <code>aggregate</code> counts days by weather type, and
+<code>collect</code> sorts the counts before <code>values</code> publishes the labels.</p>
+<div><genome-spy-doc-embed base-url="example-specs/" playground-url="/playground/?spec=/docs/example-specs/docs/grammar/transform/weather-frequency.json" height="200">
+
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;cuts.csv&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;format&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;parse&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;cut&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;number&quot;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;transform&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;values&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;field&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;cut&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;param&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;cuts&quot;</span><span class="w"> </span><span class="p">}],</span>
-<span class="w">  </span><span class="nt">&quot;scales&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;x&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;index&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;domain&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">],</span>
-<span class="w">      </span><span class="nt">&quot;gapPositions&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;expr&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;cuts&quot;</span><span class="w"> </span><span class="p">},</span>
-<span class="w">      </span><span class="nt">&quot;gapWidth&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">  </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Seattle weather types ordered by frequency&quot;</span><span class="p">,</span>
+
+<span class="w">  </span><span class="nt">&quot;params&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;selectedYear&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2012&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;bind&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Year&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;input&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;select&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;options&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;2012&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;2013&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;2014&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;2015&quot;</span><span class="p">]</span>
+<span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+
+<span class="w">  </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;vega-datasets/seattle-weather.csv&quot;</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">&quot;transform&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;filter&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;expr&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;utcyear(datum.date) === parseInt(selectedYear, 10)&quot;</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;aggregate&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;groupby&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;weather&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;collect&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;sort&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;field&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;count&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;order&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;descending&quot;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;values&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;field&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;weather&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;param&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;weatherOrder&quot;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+
+<span class="w">  </span><span class="nt">&quot;mark&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;rect&quot;</span><span class="p">,</span>
+
+<span class="w">  </span><span class="nt">&quot;encoding&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;x&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;field&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;weather&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;nominal&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;title&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Weather type&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;scale&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;band&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;domain&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;expr&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;weatherOrder&quot;</span><span class="w"> </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">&quot;padding&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">0.2</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">&quot;axis&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;labelAngle&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">&quot;y&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;field&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;count&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;quantitative&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;title&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Days&quot;</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">&quot;y2&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;datum&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>The input table could contain <code>cut</code> values <code>2</code> and <code>4</code>. The scale then inserts
-gaps before indices 2 and 4. Sorting and deduplication of gap positions are scale
-behavior; <code>"values"</code> itself preserves the prepared rows' order and duplicates.</p>
-<p>Inline, named, sequence, and <a href="../../data/lazy/">lazy inputs</a> can also
-publish outputs. Lazy outputs describe the last successfully loaded window,
-which may include prefetched data or summary bins.</p>
-<h2 id="deriving-cuts-in-a-branch">Deriving cuts in a branch<a class="headerlink" href="#deriving-cuts-in-a-branch" title="Permanent link">&para;</a></h2>
-<p>A <a href="../branch/"><code>"branch"</code></a> can filter or summarize metadata for the output while
-the main pipeline keeps all rows. In this synthetic heatmap, a slider controls
-which cluster boundaries become gaps. All 18 cells remain visible.</p>
+
+</genome-spy-doc-embed></div>
+
+<div class="admonition disclaimer">
+<p>The 2012–2015 Seattle observations come from NOAA via <code>vega-datasets</code>. The dataset derives its weather categories from the original measurements for instructional use. <a href="https://www.ncdc.noaa.gov/cdo-web/datatools/records">NOAA source</a></p>
+</div>
+<h3 id="deriving-cuts-in-a-branch">Deriving cuts in a branch<a class="headerlink" href="#deriving-cuts-in-a-branch" title="Permanent link">&para;</a></h3>
+<p>Grouping gaps make clusters easier to distinguish in a heatmap. This synthetic
+example has six feature columns in three clusters. The <strong>Minimum boundary
+strength</strong> slider controls which cluster boundaries get gaps.</p>
+<p>The <code>branch</code> compares adjacent cluster labels with <code>window</code> and filters the
+boundaries by strength. <code>values</code> publishes the selected column indices as
+<code>cuts</code>. The x scale reads that array as <code>gapPositions</code> and inserts a gap before
+each index. All six columns still reach the heatmap.</p>
 <div><genome-spy-doc-embed base-url="example-specs/" playground-url="/playground/?spec=/docs/example-specs/docs/grammar/transform/branch-values.json" height="170">
 
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -3986,9 +4377,9 @@ which cluster boundaries become gaps. All 18 cells remain visible.</p>
 
 </genome-spy-doc-embed></div>
 
-<p>The branch uses <code>window</code> to compare adjacent cluster labels, then filters
-boundaries by strength. The upstream <code>collect</code> caches metadata so changing the
-ordinary <code>minimumStrength</code> parameter replays the branch without reloading data.</p>
+<p>At a threshold of <code>0</code>, gaps appear before columns <code>2</code> and <code>4</code>. Raise the
+threshold to <code>0.5</code> to keep the gap before column <code>4</code>. The <code>collect</code> before the
+branch buffers the input so slider changes can recompute the gaps.</p>
 
 
 
@@ -4035,7 +4426,7 @@ ordinary <code>minimumStrength</code> parameter replays the branch without reloa
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -4043,10 +4434,15 @@ ordinary <code>minimumStrength</code> parameter replays the branch without reloa
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["navigation.indexes","content.action.edit"],"search":"../../../assets/javascripts/workers/search.b6b7e04f.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["navigation.indexes","content.action.edit"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7f30b55.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
         <script src="../../../app/index.js" type="module"></script>
       
